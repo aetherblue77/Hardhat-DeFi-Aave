@@ -1,0 +1,31 @@
+# Dependency directories
+node_modules/
+.pnp
+.pnp.js
+
+# Hardhat files
+cache/
+artifacts/
+
+# Security (PENTING BANGET!)
+.env
+.env.local
+.env.*.local
+
+# Testing & Coverage
+coverage/
+coverage.json
+
+# TypeChain (Jika nanti pakai TypeScript)
+typechain/
+typechain-types/
+
+# General Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# System Files
+.DS_Store
+Thumbs.db
+.vscode
